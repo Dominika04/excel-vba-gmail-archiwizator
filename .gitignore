@@ -1,0 +1,15 @@
+# Local documentation and working files
+dokumentacja.docx
+kod.txt
+makra.txt
+
+# Downloaded email attachments
+Gmail_Zalaczniki/
+
+# Excel/Office temporary lock files
+~$*.xlsm
+~$*.xlsx
+~$*.docx
+
+# Secrets
+.env
